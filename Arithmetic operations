@@ -1,0 +1,18 @@
+//Arithmatic operation
+#include <iostream>
+using namespace std;
+int main()
+
+// sum,difference,product,remainder,quotient of two number (5)
+{
+	int x, y;
+	cout << "Enter first number=";
+	cin >> x;
+	cout << "Enter second number=";
+	cin >> y;
+/
+	cout << "sum =" << x + y << endl;
+	cout << "difference =" << x - y << endl;
+	cout << "multiplication=" << x * y << endl;
+	cout << "remainder =" << x % y << endl;
+	cout << "quotient =" << x / y << endl;
